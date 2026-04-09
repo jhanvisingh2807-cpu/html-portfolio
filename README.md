@@ -1,5 +1,5 @@
 # HTML Portfolio Project
-Web Link: https://karanjthakur.github.io/html-portfolio/
+Web Link: https://jhanvisingh2807-cpu.github.io/html-portfolio/
 
 A simple multi-page HTML portfolio website.
 
